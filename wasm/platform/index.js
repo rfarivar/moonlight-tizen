@@ -3973,6 +3973,16 @@ function standardBitratePresets() {
     } else if (frameRate === '120') { // 120 FPS
       $('#bitrateSlider')[0].MaterialSlider.change('60');
     }
+  } else if (res === '3200:1800') { // 1800p (69% of the 4K pixel count, presets scaled to match)
+    if (frameRate === '30') { // 30 FPS
+      $('#bitrateSlider')[0].MaterialSlider.change('28');
+    } else if (frameRate === '60') { // 60 FPS
+      $('#bitrateSlider')[0].MaterialSlider.change('56');
+    } else if (frameRate === '90') { // 90 FPS
+      $('#bitrateSlider')[0].MaterialSlider.change('70');
+    } else if (frameRate === '120') { // 120 FPS
+      $('#bitrateSlider')[0].MaterialSlider.change('84');
+    }
   } else if (res === '3840:2160') { // 2160p
     if (frameRate === '30') { // 30 FPS
       $('#bitrateSlider')[0].MaterialSlider.change('40');
